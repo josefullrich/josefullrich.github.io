@@ -118,10 +118,33 @@ svg { display: block; }
   transform: translateY(7%) scale(1.16);
 }
 .profile h1 { margin-top: 20px; margin-bottom: 8px; font-size: 27px; }
-.profile-affiliation { color: var(--muted); font-size: 15px; line-height: 1.6; }
-.profile-email { display: inline-block; margin-top: 10px; font-size: 15px; }
-.profile-links { display: flex; align-items: baseline; gap: 9px; font-size: 15px; }
-.profile-links > span { color: var(--muted); }
+.profile-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 192px;
+  margin-left: -10px;
+}
+.profile-links a {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  color: #536e82;
+}
+.profile-links a:hover, .profile-links a:focus-visible { color: var(--accent); }
+.profile-links svg { width: 26px; height: 26px; fill: currentColor; }
+.profile-cv {
+  display: inline-grid;
+  place-items: center;
+  margin-top: 10px;
+  min-height: 44px;
+  padding: 8px 20px;
+  border-radius: 9px;
+  background: var(--accent);
+  color: white;
+  font-size: 15px;
+  text-decoration: none;
+}
+.profile-cv:hover { background: var(--accent-hover); color: white; }
 .biography { padding-left: 38px; border-left: 1px solid var(--line); min-width: 0; }
 .biography h2 { margin: 0 0 20px; font-size: 31px; }
 .biography > p:not(.interests-line) { margin-bottom: 22px; line-height: 1.8; }
@@ -284,8 +307,8 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
   .profile { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 23px; align-items: center; }
   .portrait-frame { width: 130px; border-radius: 13px; }
   .profile h1 { margin: 0 0 6px; font-size: 25px; }
-  .profile-affiliation, .profile-email, .profile-links { font-size: 13px; }
-  .profile-email { margin-top: 7px; }
+  .profile-links svg { width: 23px; height: 23px; }
+  .profile-cv { margin-top: 6px; font-size: 14px; }
   .biography { border-left: 0; padding-left: 0; }
   .biography h2 { font-size: 27px; margin-bottom: 16px; }
   .biography > p:not(.interests-line) { margin-bottom: 18px; line-height: 1.8; }
@@ -328,7 +351,6 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
   .profile { grid-template-columns: 105px minmax(0, 1fr); gap: 17px; }
   .portrait-frame { width: 105px; }
   .profile h1 { font-size: 23px; }
-  .profile-affiliation, .profile-email, .profile-links { font-size: 12px; }
   .interests-line { font-size: 15px; }
   .site-nav { gap: 1px; }
   .site-nav a { padding-inline: 11px; }
