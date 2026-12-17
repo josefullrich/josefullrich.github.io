@@ -95,7 +95,7 @@ svg { display: block; }
 .site-nav a[aria-current="page"] { color: #14462f; background: #c6ddca; }
 
 /* Keep the portrait as a real image, clipped by the frame rather than edited. */
-.home-content { padding-top: 80px; }
+.home-content { padding-top: 60px; }
 .introduction {
   display: grid;
   grid-template-columns: 244px minmax(0, 1fr);
@@ -162,7 +162,7 @@ svg { display: block; }
 @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
 
 /* Research questions and paper records have distinct, consistent roles. */
-.home-section { margin-top: 72px; scroll-margin-top: 32px; }
+.home-section { margin-top: 56px; scroll-margin-top: 32px; }
 .home-section > h2 { margin-bottom: 24px; }
 .research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .interest-card, .publication-card, .education-card, .experience-list, .project-list {
@@ -386,6 +386,10 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
   .site-header-inner { max-width: var(--content-width); }
 }
 
+@media (min-width: 701px) {
+  .home-content + .site-footer { margin-top: 64px; }
+}
+
 @media (max-width: 700px) {
   .container { width: calc(100% - 44px); }
   .site-header { padding-inline: 22px; }
@@ -410,7 +414,7 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
   .biography h2 { font-size: 27px; margin-bottom: 16px; }
   .biography > p:not(.interests-line) { margin-bottom: 18px; line-height: 1.8; }
   .interests-line { margin-top: 23px; font-size: 17px; }
-  .home-section { margin-top: 48px; }
+  .home-section { margin-top: 40px; }
   h2 { font-size: 26px; }
   .home-section > h2 { margin-bottom: 19px; }
   .publication-card { padding: 23px 24px; }
