@@ -20,7 +20,7 @@
   <meta name="twitter:title" content="Josef Ullrich | Electrical Engineering" />
   <meta name="twitter:description" content="Josef Ullrich is a BS student in Electrical Engineering at UC Santa Barbara, researching wireless localization, signal processing, and coded computation." />
   <meta name="twitter:image" content="https://josefullrich.com/assets/headshot-lighter.png" />
-  <link rel="stylesheet" href="styles.css?v=research-20261216" />
+  <link rel="stylesheet" href="styles.css?v=research-figures-1" />
   <script src="script.js?v=20261216" defer></script>
 </head>
 <body>
@@ -85,28 +85,27 @@
     <section class="home-section" id="research" aria-labelledby="research-heading">
       <h2 id="research-heading">Research</h2>
       <div class="research-grid">
-        <article class="interest-card research-feature">
-          <h3>Cellular Localization Using Wireless Digital Twins</h3>
-          <p class="interest-affiliation"><a href="https://wcsl.ece.ucsb.edu/">Wireless Communications and Sensornets Laboratory (WCSL)</a> &middot; Prof. Upamanyu Madhow</p>
+        <article class="interest-card">
+          <img src="assets/times-square.png" alt="Oblique 3D view of the Times Square digital twin showing building heights and streets" width="960" height="540" />
+          <h3>Cellular Localization Using Digital Twins</h3>
+          <p class="interest-affiliation"><a href="https://wcsl.ece.ucsb.edu/">WCSL</a> &middot; Prof. Upamanyu Madhow</p>
           <p class="research-question"><em>How well do localization results obtained in simulation carry over to the physical environment?</em></p>
-          <p>I investigate cellular localization using beam-delay profiles generated from wireless digital twins. Building on the laboratory's ray-tracing and convolutional neural network (CNN) infrastructure, I developed tools to generate realistic user trajectories and convert three-dimensional scenes into building-occupancy maps. I also added support for multiple base stations by stacking their beam-delay profiles as separate input channels to the CNN.</p>
-          <p>After noticing inaccuracies in simulated building geometry, I integrated building and building-part height information from Overture Maps into Geo2SigMap. This reduced the proportion of buildings assigned recognizable filler heights from 22% to 0% in the tested scene. Duke's FuNCtions Laboratory later incorporated this approach into Geo2SigMap.</p>
-          <p>I also developed a synthetic attenuation strategy to improve robustness to vehicle obstructions, achieving a 15% reduction in mean localization error compared to the baseline model on a simulated car-obstruction dataset.</p>
-          <p class="research-links"><strong>Links:</strong> <a href="https://arxiv.org/abs/2612.04913" target="_blank" rel="noopener">Paper ↗</a> &middot; <a href="https://github.com/WCSL-UCSB/digital-twin-based-positioning" target="_blank" rel="noopener">Code ↗</a></p>
+          <p>I investigate cellular localization using beam-delay profiles generated from wireless digital twins. My work includes multi-base-station localization, improving the geometric accuracy of digital twins, and developing synthetic attenuation strategies that reduced mean localization error by 15% on a simulated car-obstruction dataset.</p>
+          <p class="research-links"><a href="https://arxiv.org/abs/2612.04913" target="_blank" rel="noopener">Paper ↗</a> &middot; <a href="https://github.com/WCSL-UCSB/digital-twin-based-positioning" target="_blank" rel="noopener">Code ↗</a></p>
         </article>
         <article class="interest-card">
+          <img src="assets/wifi-spectrogram.png" alt="MATLAB spectrogram of Wi-Fi channel measurements during human motion, with frequency in hertz plotted against time in seconds" width="960" height="540" />
           <h3>Wi-Fi-Based Human Motion Sensing</h3>
           <p class="interest-affiliation"><a href="https://web.ece.ucsb.edu/mostofi-lab/">Mostofi Lab</a> &middot; Prof. Yasamin Mostofi</p>
           <p class="research-question"><em>How can we use wireless measurements to distinguish between different types of human motion?</em></p>
-          <p>I am working to recreate the data-processing pipeline described in the XModal-ID paper. Using MATLAB, I have processed Wi-Fi channel state information (CSI) datasets using short-time Fourier and Hermite spectrograms to estimate torso speed.</p>
-          <p>I am particularly interested in designing physical experiments to investigate how reliably wireless sensing algorithms can distinguish between different human movements.</p>
+          <p>I am recreating the data-processing pipeline described in the XModal-ID paper. Using MATLAB, I have processed Wi-Fi channel state information using short-time Fourier and Hermite spectrograms to estimate torso speed.</p>
         </article>
         <article class="interest-card">
+          <img src="assets/distributed-computation.svg" alt="An encoder distributes tasks to parallel workers and a decoder combines their replies" width="960" height="540" />
           <h3>Coded Computation</h3>
           <p class="interest-affiliation"><a href="https://sil.ece.ucsb.edu/">Science of Information Lab</a> &middot; Prof. Qian Yu</p>
-          <p class="research-question"><em>How can we distribute computations across workers while minimizing the number of worker replies needed to guarantee recovery?</em></p>
-          <p>I investigate how to distribute computations across workers while minimizing the recovery threshold, regardless of which workers reply. My work focuses on nonhomogeneous bi-affine functions acting on two sets of two-component inputs.</p>
-          <p>I have developed encoding schemes that take advantage of the algebraic structure of these functions and am currently working on extending these constructions to an arbitrary number of inputs.</p>
+          <p class="research-question"><em>How many worker replies are necessary to guarantee recovery in distributed computation?</em></p>
+          <p>I investigate optimal recovery thresholds for nonhomogeneous bi-affine functions. I have developed encoding schemes that take advantage of their algebraic structure and am working on extending these constructions to an arbitrary number of inputs.</p>
         </article>
       </div>
     </section>
