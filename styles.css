@@ -179,16 +179,16 @@ svg { display: block; }
   line-height: 1.55;
 }
 .interest-card img { width: 100%; aspect-ratio: 16 / 9; border-bottom: 1px solid var(--line); }
+.interest-card .research-twin { object-fit: contain; background: #f7f8f6; }
 .interest-card h3, .interest-card p { margin-inline: 20px; }
 .interest-card h3 { margin-block: 17px 6px; font-size: 19px; text-wrap: balance; }
 .interest-card p + p { margin-top: 12px; }
 .interest-affiliation { color: var(--muted); font-size: 14px; line-height: 1.5; }
 .research-question { color: var(--accent); }
-.research-links { font-size: 15px; word-spacing: 2px; }
 @media (min-width: 901px) {
   .interest-card {
     display: grid;
-    grid-row: span 6;
+    grid-row: span 5;
     grid-template-rows: subgrid;
     row-gap: 0;
   }
