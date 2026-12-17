@@ -306,6 +306,8 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px 12px; padding-top: 22px; margin-top: auto; }
 .tag { color: var(--muted); font-size: 12px; }
 
+.project-card-description + .project-card-description { margin-top: 12px; }
+.all-projects { margin-top: 18px; text-align: right; font-size: 14px; }
 .selected-project {
   display: grid;
   grid-template-columns: clamp(160px, 19vw, 210px) 1fr;

@@ -20,7 +20,7 @@
   <meta name="twitter:title" content="Projects | Josef Ullrich" />
   <meta name="twitter:description" content="Selected electrical engineering projects by Josef Ullrich: radar imaging, analog circuits, and digital filters." />
   <meta name="twitter:image" content="https://josefullrich.com/assets/headshot-lighter.png" />
-  <link rel="stylesheet" href="styles.css?v=selected-projects-1" />
+  <link rel="stylesheet" href="styles.css?v=asml-1" />
   <script src="script.js?v=20261117-2" defer></script>
 </head>
 <body>
@@ -45,6 +45,24 @@
 
 
         <div class="project-grid">
+          <article class="project-card" id="asml">
+            <div class="project-card-heading">
+              <h3>ASML Senior Capstone: Optimizing EUV Source Power</h3>
+              <a href="https://github.com/josefullrich/ASML" target="_blank" rel="noopener" aria-label="Code for the ASML senior capstone">Code&nbsp;↗</a>
+            </div>
+            <p class="project-card-description">
+              Our team is developing a way to tune nine settings on an extreme ultraviolet (EUV) source to maximize output while keeping die yield at or above 99.5%. I evaluated tabular foundation models as alternatives to Gaussian processes and built a Google Colab workflow for running Bayesian optimization experiments.
+            </p>
+            <p class="project-card-description">
+              In our fall benchmark, we used 600 measurements per simulated machine, reserving the last 30 to recheck promising settings. With Kumo as the prediction model, our optimizer met the yield requirement on all 10 machines. The median EUV energy at the final settings was 5.94 mJ.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Bayesian Optimization</span>
+              <span class="tag">Tabular Foundation Models</span>
+            </div>
+          </article>
+
           <article class="project-card">
             <div class="project-card-heading">
               <div>

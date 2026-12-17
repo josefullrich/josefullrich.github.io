@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" width="420" height="280">
+  <title>Final die yield by simulated machine</title>
+  <desc>With 600 measurements per machine, the final settings for all ten machines exceeded the 99.5% minimum.</desc>
+  <rect width="420" height="280" fill="#f7f8f6"/>
+  <g font-family="Arial, sans-serif" fill="#33483b" font-size="21">
+    <text x="22" y="35" font-size="24" font-weight="bold">Final die yield</text>
+    <path d="M91 70H400 M91 142H400" fill="none" stroke="#ced9cd" stroke-width="2"/>
+    <path d="M91 214H400" stroke="#975631" stroke-dasharray="8 5" stroke-width="3"/>
+    <g text-anchor="end">
+      <text x="80" y="77">99.9%</text>
+      <text x="80" y="149">99.7%</text>
+      <text x="80" y="221" fill="#824622">99.5%</text>
+    </g>
+    <text x="398" y="202" text-anchor="end" fill="#824622" font-size="19">Minimum</text>
+    <text x="210" y="258" text-anchor="middle">10 simulated machines</text>
+  </g>
+  <g fill="#155438">
+    <circle cx="110" cy="178" r="9"/>
+    <circle cx="140" cy="142" r="9"/>
+    <circle cx="170" cy="70" r="9"/>
+    <circle cx="200" cy="106" r="9"/>
+    <circle cx="230" cy="106" r="9"/>
+    <circle cx="260" cy="106" r="9"/>
+    <circle cx="290" cy="106" r="9"/>
+    <circle cx="320" cy="142" r="9"/>
+    <circle cx="350" cy="70" r="9"/>
+    <circle cx="380" cy="106" r="9"/>
+  </g>
+</svg>
