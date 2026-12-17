@@ -5,23 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#e5eee3" />
   <title>Projects | Josef Ullrich</title>
-  <meta name="description" content="Selected electrical engineering projects by Josef Ullrich: radar imaging, analog circuits, and digital filters." />
+  <meta name="description" content="Josef Ullrich’s engineering projects include EUV source optimization with ASML, radar imaging, analog circuits, and digital filter design." />
   <meta name="author" content="Josef Ullrich" />
   <link rel="canonical" href="https://josefullrich.com/projects.html" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261212" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Josef Ullrich" />
   <meta property="og:title" content="Projects | Josef Ullrich" />
-  <meta property="og:description" content="Selected electrical engineering projects by Josef Ullrich: radar imaging, analog circuits, and digital filters." />
+  <meta property="og:description" content="Josef Ullrich’s engineering projects include EUV source optimization with ASML, radar imaging, analog circuits, and digital filter design." />
   <meta property="og:url" content="https://josefullrich.com/projects.html" />
   <meta property="og:image" content="https://josefullrich.com/assets/headshot-lighter.png" />
   <meta property="og:image:alt" content="Josef Ullrich" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Projects | Josef Ullrich" />
-  <meta name="twitter:description" content="Selected electrical engineering projects by Josef Ullrich: radar imaging, analog circuits, and digital filters." />
+  <meta name="twitter:description" content="Josef Ullrich’s engineering projects include EUV source optimization with ASML, radar imaging, analog circuits, and digital filter design." />
   <meta name="twitter:image" content="https://josefullrich.com/assets/headshot-lighter.png" />
-  <link rel="stylesheet" href="styles.css?v=asml-1" />
-  <script src="script.js?v=20261117-2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=project-list-1" />
+
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -41,147 +41,56 @@
 
   <main id="main" class="container document-content">
     <div class="page-intro"><h1>Projects</h1></div>
-<section id="projects" aria-label="Project list">
-
-
-        <div class="project-grid">
-          <article class="project-card" id="asml">
-            <div class="project-card-heading">
-              <h3>ASML Senior Capstone: Optimizing EUV Source Power</h3>
-              <a href="https://github.com/josefullrich/ASML" target="_blank" rel="noopener" aria-label="Code for the ASML senior capstone">Code&nbsp;↗</a>
-            </div>
-            <p class="project-card-description">
-              Our team is developing a way to tune nine settings on an extreme ultraviolet (EUV) source to maximize output while keeping die yield at or above 99.5%. I evaluated tabular foundation models as alternatives to Gaussian processes and built a Google Colab workflow for running Bayesian optimization experiments.
-            </p>
-            <p class="project-card-description">
-              In our fall benchmark, we used 600 measurements per simulated machine, reserving the last 30 to recheck promising settings. With Kumo as the prediction model, our optimizer met the yield requirement on all 10 machines. The median EUV energy at the final settings was 5.94 mJ.
-            </p>
-            <div class="tags">
-              <span class="tag">Python</span>
-              <span class="tag">Bayesian Optimization</span>
-              <span class="tag">Tabular Foundation Models</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card-heading">
-              <div>
-                <h3>Ground-Penetrating Radar Imaging</h3>
-              </div>
-              <a
-                class="project-pdf-button"
-                href="assets/pdfs/ground-penetrating-radar.pdf"
-                download="ground-penetrating-radar.pdf"
-                aria-label="Download the Ground-Penetrating Radar Imaging project PDF"
-                title="Download project PDF"
-              >
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                  <path d="M14 2v6h6M8 13h8M8 17h6"/>
-                </svg>
-              </a>
-            </div>
-            <p class="project-card-description">
-              Reconstructed subsurface pavement images from FMCW radar data using inverse FFT
-              processing in MATLAB, identifying rebar approximately 10&ndash;15 cm below the surface.
-            </p>
-            <div class="tags">
-              <span class="tag">MATLAB</span>
-              <span class="tag">FMCW Radar</span>
-              <span class="tag">Signal Processing</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card-heading">
-              <div>
-                <h3>Guitar Signal Chain and Filters</h3>
-              </div>
-              <div class="project-card-actions" role="group" aria-label="Guitar Signal Chain and Filters project links">
-                <a
-                  class="project-pdf-button"
-                  href="https://drive.google.com/file/d/1m3yyWG97sLoY01PakV-pX5V3QMYi_n5y/view?usp=sharing"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View the Guitar Signal Chain and Filters poster"
-                  title="View poster"
-                >
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                    <path d="M14 2v6h6M8 13h8M8 17h6"/>
-                  </svg>
-                </a>
-                <a
-                  class="project-pdf-button"
-                  href="https://github.com/josefullrich1/Guitar-Signal-Chain-and-Filters"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View the Guitar Signal Chain and Filters circuits on GitHub"
-                  title="View circuits on GitHub"
-                >
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.167 6.839 9.489.5.092.682-.217.682-.48 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.455-1.156-1.11-1.464-1.11-1.464-.91-.622.069-.609.069-.609 1.004.07 1.532 1.03 1.532 1.03.892 1.529 2.341 1.087 2.91.831.091-.646.35-1.087.636-1.337-2.221-.253-4.555-1.111-4.555-4.943 0-1.092.39-1.984 1.029-2.683-.103-.253-.446-1.269.098-2.645 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.294 2.747-1.025 2.747-1.025.546 1.376.202 2.392.1 2.645.64.699 1.028 1.591 1.028 2.683 0 3.842-2.337 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.337-.012 2.416-.012 2.744 0 .266.18.577.688.479A10.004 10.004 0 0 0 22 12c0-5.523-4.477-10-10-10Z"/>
-                  </svg>
-                </a>
-                <a
-                  class="project-pdf-button"
-                  href="https://drive.google.com/drive/folders/1pUM6McadZK6jp-Q_NMeijgBzVHkA-kqZ?usp=sharing"
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="View the Guitar Signal Chain and Filters demonstration videos"
-                  title="View demonstration"
-                >
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="2" y="4" width="20" height="16" rx="2"/>
-                    <path d="m10 9 5 3-5 3Z"/>
-                  </svg>
-                </a>
-              </div>
-            </div>
-            <p class="project-card-description">
-              Developed and tested a full guitar signal chain (input buffer, pre-amp, drive amp,
-              output buffer) from initial design and simulation through hands-on build and verification.
-              Applied principles from Signal Processing and Circuit Analysis courses to design and
-              implement fuzz, band-pass, and delay filters, selecting cutoff frequencies and tuning
-              component values for desired frequency responses.
-            </p>
-            <div class="tags">
-              <span class="tag">LTspice</span>
-              <span class="tag">Analog Circuit Design</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-card-heading">
-              <div>
-                <h3>Digital Highpass Butterworth Filter</h3>
-              </div>
-              <a
-                class="project-pdf-button"
-                href="assets/pdfs/butterworth-filter.pdf"
-                download="butterworth-filter.pdf"
-                aria-label="Download the Digital Highpass Butterworth Filter project PDF"
-                title="Download project PDF"
-              >
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-                  <path d="M14 2v6h6M8 13h8M8 17h6"/>
-                </svg>
-              </a>
-            </div>
-            <p class="project-card-description">
-              Designed and verified a digital highpass Butterworth filter using analog lowpass
-              conversion and the bilinear transformation. The final design achieved 0.47 dB
-              passband attenuation and 24.21 dB stopband attenuation.
-            </p>
-            <div class="tags">
-              <span class="tag">MATLAB</span>
-              <span class="tag">DSP</span>
-              <span class="tag">Digital Filters</span>
-            </div>
-          </article>
+    <section id="projects" aria-label="Project list">
+      <article class="selected-project" id="asml">
+        <div class="project-thumb">
+          <img src="assets/asml-yield.svg" loading="lazy" alt="Final die yields ranged from 99.6% to 99.9% across ten simulated machines, above the 99.5% minimum." />
         </div>
-      </section>
+        <h3>ASML Senior Capstone: Optimizing EUV Source Power</h3>
+        <p>I evaluated tabular foundation models for tuning extreme ultraviolet (EUV) sources. Our team’s Bayesian optimizer selected settings that met the 99.5% die yield requirement on all 10 simulated machines.</p>
+        <p class="project-tools">Python · Bayesian Optimization · Tabular Foundation Models</p>
+        <p class="project-resources"><a href="https://github.com/josefullrich/ASML" target="_blank" rel="noopener" aria-label="Code for the ASML senior capstone">Code ↗</a></p>
+        <details class="project-notes">
+          <summary>Project details</summary>
+          <p>I built a Google Colab workflow to compare tabular foundation models with Gaussian processes for tuning nine EUV source settings. In our fall benchmark, we used 600 measurements per simulated machine, reserving the last 30 to recheck promising settings. With Kumo as the prediction model, the median EUV energy at the final settings was 5.94 mJ.</p>
+        </details>
+      </article>
+      <article class="selected-project">
+        <div class="project-thumb">
+          <img class="radar-detail" src="assets/radar-reconstruction.png" loading="lazy" alt="Detail of the reconstructed pavement radar image" />
+        </div>
+        <h3>Ground-Penetrating Radar Imaging</h3>
+        <p>Reconstructed subsurface pavement images from FMCW radar data using inverse FFT processing in MATLAB, identifying rebar approximately 10–15 cm below the surface.</p>
+        <p class="project-tools">MATLAB · FMCW Radar · Signal Processing</p>
+        <p class="project-resources"><a href="assets/pdfs/ground-penetrating-radar.pdf" target="_blank" rel="noopener" aria-label="Paper on ground-penetrating radar imaging">Paper ↗</a></p>
+      </article>
+      <article class="selected-project">
+        <div class="project-thumb">
+          <img class="circuit-detail" src="assets/guitar-circuit.jpg" loading="lazy" alt="Wired guitar-effects breadboard with labeled preamp and fuzz filter" />
+        </div>
+        <h3>Guitar Signal Chain and Filters</h3>
+        <p>Designed, simulated, built, and tested an analog guitar signal chain incorporating preamplification, fuzz, band-pass filtering, and delay effects.</p>
+        <p class="project-tools">LTspice · Analog Circuit Design · Hardware</p>
+        <p class="project-resources">
+          <a href="https://drive.google.com/file/d/1m3yyWG97sLoY01PakV-pX5V3QMYi_n5y/view?usp=sharing" target="_blank" rel="noopener">Poster ↗</a> ·
+          <a href="https://github.com/josefullrich1/Guitar-Signal-Chain-and-Filters" target="_blank" rel="noopener">Circuits ↗</a> ·
+          <a href="https://drive.google.com/drive/folders/1pUM6McadZK6jp-Q_NMeijgBzVHkA-kqZ?usp=sharing" target="_blank" rel="noopener">Demonstration ↗</a>
+        </p>
+        <details class="project-notes">
+          <summary>Project details</summary>
+          <p>I built the signal chain with an input buffer, preamp, drive amplifier, and output buffer. I selected cutoff frequencies and component values for the filters, then tested the assembled circuit.</p>
+        </details>
+      </article>
+      <article class="selected-project">
+        <div class="project-thumb">
+          <img src="assets/butterworth-response.png" loading="lazy" alt="Butterworth highpass filter amplitude response with a central stopband" />
+        </div>
+        <h3>Digital Highpass Butterworth Filter</h3>
+        <p>Designed and verified a digital highpass Butterworth filter in MATLAB, achieving 0.47 dB passband attenuation and 24.21 dB stopband attenuation.</p>
+        <p class="project-tools">MATLAB · DSP · Digital Filter Design</p>
+        <p class="project-resources"><a href="assets/pdfs/butterworth-filter.pdf" target="_blank" rel="noopener" aria-label="Paper on digital highpass Butterworth filter design">Paper ↗</a></p>
+      </article>
+    </section>
   </main>
   <footer class="site-footer container">
     <a class="footer-name" href="./">Josef Ullrich</a>
@@ -192,5 +101,14 @@
       <a href="projects.html">Projects</a>
     </nav>
   </footer>
+  <script>
+    function openLinkedProject() {
+      const project = document.getElementById(location.hash.slice(1));
+      const notes = project?.matches('.selected-project') && project.querySelector('.project-notes');
+      if (notes) notes.open = true;
+    }
+    openLinkedProject();
+    window.addEventListener('hashchange', openLinkedProject);
+  </script>
 </body>
 </html>
