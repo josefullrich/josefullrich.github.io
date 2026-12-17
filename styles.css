@@ -172,10 +172,13 @@ svg { display: block; }
   background: var(--card);
   box-shadow: 0 3px 10px rgba(51, 60, 41, 0.025);
 }
-.interest-card { display: flex; flex-direction: column; padding: 25px 27px; }
-.interest-card h3 { margin-bottom: 12px; font-size: 19px; }
-.interest-card > p:not(.interest-affiliation) { font-size: 15.5px; line-height: 1.7; margin-bottom: 18px; }
-.interest-card .interest-affiliation { margin-top: auto; color: var(--muted); font-size: 13.5px; line-height: 1.6; }
+.research-feature { grid-column: 1 / -1; }
+.interest-card { padding: 25px 27px; }
+.interest-card h3 { margin-bottom: 5px; font-size: 19px; }
+.interest-card p + p { margin-top: 12px; }
+.interest-affiliation { color: var(--muted); font-size: 14px; line-height: 1.6; }
+.research-question { color: var(--accent); }
+.research-links { font-size: 15px; word-spacing: 2px; }
 .publication-card { padding: 28px 30px; }
 .publication-with-image {
   display: grid;
@@ -318,8 +321,6 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
   .home-section > h2 { margin-bottom: 19px; }
   .research-grid { grid-template-columns: 1fr; gap: 16px; }
   .interest-card { padding: 23px 24px; }
-  .interest-card h3 { font-size: 19px; }
-  .interest-card > p:not(.interest-affiliation) { margin-bottom: 18px; }
   .publication-card { padding: 23px 24px; }
   .publication-with-image { grid-template-columns: 1fr; gap: 24px; }
   .publication-image { max-width: 280px; justify-self: center; }
