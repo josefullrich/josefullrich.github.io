@@ -6,7 +6,7 @@
       <path fill="#42725c" d="M0 0 7 3.5 0 7Z"/>
     </marker>
   </defs>
-  <rect width="960" height="540" fill="#eef3e9"/>
+  <rect width="960" height="540" fill="#f7f8f6"/>
   <g fill="none" stroke="#42725c" stroke-width="4" marker-end="url(#arrow)">
     <path d="M226 270H260Q284 270 284 246V124Q284 100 308 100H359"/>
     <path d="M226 270H359"/>
