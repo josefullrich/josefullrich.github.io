@@ -276,15 +276,44 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
 .coursework summary { list-style: none; cursor: pointer; color: var(--accent); font-size: 14px; font-style: italic; width: fit-content; }
 .coursework > summary::after { content: '+'; margin-left: 9px; }
 .coursework[open] > summary::after { content: '−'; }
-.coursework-content { display: grid; gap: 22px; margin-top: 18px; }
-.coursework-group h4 { margin: 0 0 10px; color: var(--ink); font-size: 14px; }
+.coursework-content { display: grid; margin-top: 18px; }
+.coursework-group h4 {
+  margin: 0;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.45;
+}
 .coursework-group ul { list-style: none; padding: 0; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
-.coursework-group li { display: grid; grid-template-columns: 7em 1fr; }
-.coursework-group li + li { margin-top: 8px; }
-.coursework-group li span { color: var(--text); font-weight: 600; }
-.coursework-group em { grid-column: 2; color: var(--accent); }
+.coursework-group li {
+  display: grid;
+  grid-template-columns: 6.75em minmax(0, 1fr);
+  column-gap: 12px;
+  padding-block: 9px;
+  overflow-wrap: anywhere;
+}
+.coursework-group li + li { border-top: 1px solid rgba(21, 84, 56, 0.08); }
+.coursework-group li > span:first-child { color: var(--accent); font-weight: 600; white-space: nowrap; }
+.graduate-badge {
+  grid-column: 2;
+  justify-self: start;
+  margin-top: 4px;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: #e2f0e5;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 600;
+}
 @media (min-width: 1050px) {
-  .coursework-content { grid-template-columns: 1.12fr 1fr 1fr; gap: 28px; }
+  .coursework-content { grid-template-columns: 1.12fr 1fr 1fr; }
+  .coursework-group { display: grid; grid-row: span 2; grid-template-rows: subgrid; }
+  .coursework-group:not(:last-child) { padding-right: 18px; }
+  .coursework-group + .coursework-group { border-left: 1px solid var(--line); padding-left: 18px; }
+}
+@media (max-width: 1049px) {
+  .coursework-group + .coursework-group { margin-top: 10px; padding-top: 19px; border-top: 1px solid var(--line); }
 }
 
 .site-footer { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding-block: 25px 32px; margin-top: 92px; border-top: 1px solid var(--line); }
