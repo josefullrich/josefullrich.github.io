@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
-  <title>Distributed computation</title>
-  <desc>Encoded tasks go to workers in parallel. A decoder combines their replies.</desc>
+  <title>Coded computation with a straggler</title>
+  <desc>In this example, Workers 1 and 2 return enough information for decoding while Worker 3 is still processing its task.</desc>
   <defs>
     <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
       <path fill="#42725c" d="M0 0 7 3.5 0 7Z"/>
@@ -13,8 +13,8 @@
     <path d="M226 270H260Q284 270 284 294V416Q284 440 308 440H359"/>
     <path d="M592 100H652Q676 100 676 124V215Q676 236 697 236H729"/>
     <path d="M592 270H729"/>
-    <path d="M592 440H652Q676 440 676 416V325Q676 304 697 304H729"/>
   </g>
+  <path d="M592 440H652Q676 440 676 416V325Q676 304 697 304" fill="none" stroke="#878d8b" stroke-width="5" stroke-dasharray="14 10"/>
   <g fill="#20583f">
     <rect x="34" y="210" width="192" height="120" rx="20"/>
     <rect x="734" y="210" width="192" height="120" rx="20"/>
@@ -22,12 +22,13 @@
   <g fill="#fffdf7" stroke="#779581" stroke-width="3">
     <rect x="368" y="45" width="224" height="110" rx="18"/>
     <rect x="368" y="215" width="224" height="110" rx="18"/>
-    <rect x="368" y="385" width="224" height="110" rx="18"/>
+    <rect x="368" y="385" width="224" height="110" rx="18" fill="#e6e8e7" stroke="#939997"/>
   </g>
   <g font-family="Arial, sans-serif" font-size="38" text-anchor="middle" fill="#34251e">
     <g fill="white" font-weight="bold"><text x="130" y="283">Encode</text><text x="830" y="283">Decode</text></g>
     <text x="480" y="113">Worker 1</text>
     <text x="480" y="283">Worker 2</text>
-    <text x="480" y="453">Worker 3</text>
+    <text x="480" y="432" fill="#464c49">Worker 3</text>
+    <text x="480" y="474" fill="#505753" font-size="34" font-style="italic">Straggler</text>
   </g>
 </svg>
