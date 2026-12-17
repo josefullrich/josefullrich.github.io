@@ -306,6 +306,41 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px 12px; padding-top: 22px; margin-top: auto; }
 .tag { color: var(--muted); font-size: 12px; }
 
+.selected-project {
+  display: grid;
+  grid-template-columns: clamp(160px, 19vw, 210px) 1fr;
+  gap: 5px 26px;
+  align-items: center;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.selected-project + .selected-project {
+  margin-top: 21px;
+  padding-top: 21px;
+  border-top: 1px solid var(--line);
+}
+.project-thumb {
+  grid-row: span 4;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: white;
+}
+.project-thumb img { width: 100%; height: 100%; object-fit: contain; }
+/* Show a detail from the very wide radar strip. The paper includes the full plot. */
+.project-thumb .radar-detail { object-fit: cover; object-position: 46.8% center; padding-block: 7%; }
+.project-thumb .circuit-detail { object-fit: cover; object-position: center 65%; }
+.selected-project h3 { font-size: 19px; }
+.project-tools { color: var(--muted); font-size: 14px; font-style: italic; }
+.project-resources { font-size: 14px; word-spacing: 3px; }
+.project-resources a { display: inline-block; font-weight: 600; }
+
+@media (max-width: 850px) {
+  .site-nav { gap: 3px; }
+  .site-nav a { padding-inline: 9px; }
+}
+
 @media (max-width: 1000px) {
   .introduction { grid-template-columns: 210px minmax(0, 1fr); gap: 36px; }
   .portrait-frame { width: 205px; }
@@ -319,8 +354,12 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
   .site-header { padding-inline: 22px; }
   .site-header-inner { min-height: 0; padding-block: 22px 17px; flex-wrap: wrap; gap: 13px; }
   .wordmark { font-size: 21px; }
-  .site-nav { width: 100%; gap: 6px; }
-  .site-nav a { min-height: 40px; padding: 5px 13px; font-size: 14px; }
+  .site-nav { width: 100%; justify-content: space-between; }
+  .site-nav a { min-height: 40px; padding: 5px 9px; font-size: 14px; }
+  .selected-project { grid-template-columns: 112px 1fr; gap: 9px 16px; }
+  .project-thumb { grid-row: 1; }
+  .selected-project p { grid-column: 1 / -1; }
+  .project-resources a { padding-block: 5px; }
   .home-content { padding-top: 34px; }
   .introduction { grid-template-columns: 1fr; gap: 37px; }
   .profile { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 23px; align-items: center; }
@@ -362,13 +401,19 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
   .project-grid { grid-template-columns: 1fr; gap: 18px; }
 }
 
+@media (max-width: 515px) {
+  .site-nav { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .selected-project h3 { font-size: 17px; }
+}
+
 @media (max-width: 380px) {
   .profile { grid-template-columns: 105px minmax(0, 1fr); gap: 17px; }
   .portrait-frame { width: 105px; }
   .profile h1 { font-size: 23px; }
   .interests-line { font-size: 15px; }
   .site-nav { gap: 1px; }
-  .site-nav a { padding-inline: 11px; }
+  .site-nav a { padding-inline: 3px; }
+  .selected-project { grid-template-columns: 88px 1fr; column-gap: 12px; }
   .publication-card, .education-card { padding-inline: 21px; }
 }
 
