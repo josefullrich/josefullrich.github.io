@@ -273,14 +273,19 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
 .education-dates { border-left: 1px solid var(--line); padding: 6px 0 6px 36px; }
 .education-dates p { color: var(--text); }
 .coursework { margin-top: 18px; padding-top: 13px; border-top: 1px solid var(--line); }
-.coursework summary { list-style: none; cursor: pointer; color: var(--accent); font-size: 13px; width: fit-content; }
+.coursework summary { list-style: none; cursor: pointer; color: var(--accent); font-size: 14px; font-style: italic; width: fit-content; }
 .coursework > summary::after { content: '+'; margin-left: 9px; }
 .coursework[open] > summary::after { content: '−'; }
-.coursework-content { margin-top: 14px; }
-.coursework-group { margin-top: 8px; }
-.coursework-group summary { color: var(--text); font-weight: 600; font-size: 14px; padding-block: 4px; }
-.coursework-group ul { font-size: 14px; padding-left: 21px; color: var(--muted); }
-.coursework-group li + li { margin-top: 5px; }
+.coursework-content { display: grid; gap: 22px; margin-top: 18px; }
+.coursework-group h4 { margin: 0 0 10px; color: var(--ink); font-size: 14px; }
+.coursework-group ul { list-style: none; padding: 0; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.45; }
+.coursework-group li { display: grid; grid-template-columns: 7em 1fr; }
+.coursework-group li + li { margin-top: 8px; }
+.coursework-group li span { color: var(--text); font-weight: 600; }
+.coursework-group em { grid-column: 2; color: var(--accent); }
+@media (min-width: 1050px) {
+  .coursework-content { grid-template-columns: 1.12fr 1fr 1fr; gap: 28px; }
+}
 
 .site-footer { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding-block: 25px 32px; margin-top: 92px; border-top: 1px solid var(--line); }
 .footer-name { color: var(--ink); text-decoration: none; font-weight: 700; font-size: 17px; letter-spacing: -0.025em; }
