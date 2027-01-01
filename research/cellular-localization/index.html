@@ -20,7 +20,7 @@
   <meta name="twitter:title" content="Cellular Localization Using Digital Twins | Josef Ullrich" />
   <meta name="twitter:description" content="Josef Ullrich’s research on cellular positioning using beam-delay profiles, digital twins and synthetic attenuation at UCSB." />
   <meta name="twitter:image" content="https://josefullrich.com/assets/times-square.png" />
-  <link rel="stylesheet" href="../../styles.css?v=localization-1" />
+  <link rel="stylesheet" href="../../styles.css?v=localization-2" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -102,7 +102,6 @@
         <h2>Positioning With a Missing Base Station</h2>
         <p>In our paper, we studied a separate question in downtown Boston. Could one model handle different sets of available base stations?</p>
         <p>We compared stacking profiles at the input with <em>late fusion</em>, where each base station has its own encoder and we combine the resulting features. With propagation perturbations and one of four base stations missing, augmented training reduced mean error by 53–64% for late fusion, depending on which station we removed. We excluded locations where no signal remained at any station.</p>
-        <p>These experiments used simulated channels. Testing on measured channels is still needed to determine how much site-specific calibration a real deployment would require.</p>
       </div>
       <figure>
         <a href="../../assets/bostontwin-cambridge-layout.png" aria-label="View the BostonTwin layout at full size">
@@ -110,6 +109,23 @@
         </a>
         <figcaption>Four base stations near Cambridge Street and Somerset Street in downtown Boston.</figcaption>
       </figure>
+      <table class="study-results">
+        <caption>Mean positioning error with late fusion in the Boston simulation · <a href="https://arxiv.org/pdf/2612.04913">Table II</a></caption>
+        <thead>
+          <tr>
+            <th scope="col">Missing BS</th>
+            <th scope="col">Nominal training</th>
+            <th scope="col">Augmented training</th>
+            <th scope="col">Error reduction</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">BS1</th><td>26.33 m</td><td>12.46 m</td><td>52.7%</td></tr>
+          <tr><th scope="row">BS2</th><td>39.82 m</td><td>17.12 m</td><td>57.0%</td></tr>
+          <tr><th scope="row">BS3</th><td>27.16 m</td><td>9.66 m</td><td>64.4%</td></tr>
+          <tr><th scope="row">BS4</th><td>22.86 m</td><td>10.29 m</td><td>55.0%</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <section>
