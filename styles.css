@@ -268,6 +268,8 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
 .experience-details li + li { margin-top: 6px; }
 .education-card { padding: 25px 30px; }
 .education-summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 40px; }
+.education-school { display: grid; grid-template-columns: auto 1fr; column-gap: 20px; }
+.education-school img { grid-row: 1 / span 4; align-self: center; }
 .education-summary h3 { margin-bottom: 4px; }
 .education-summary p { font-size: 15px; color: var(--muted); line-height: 1.7; }
 .education-dates { border-left: 1px solid var(--line); padding: 6px 0 6px 36px; }
@@ -434,6 +436,11 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
   .education-card { padding: 23px 24px; }
   .education-summary { grid-template-columns: 1fr; gap: 18px; }
   .education-summary h3 { font-size: 20px; }
+  .education-school { column-gap: 12px; }
+  .education-school img { grid-row: 1; width: 48px; }
+  .education-school h3 { align-self: center; margin: 0; }
+  .education-school p { grid-column: 1 / -1; }
+  .education-school h3 + p { margin-top: 10px; }
   .education-summary p { font-size: 14px; }
   .education-dates { padding: 16px 0 0; border-left: 0; border-top: 1px solid var(--line); }
   .site-footer { flex-direction: column; gap: 13px; margin-top: 62px; padding-block: 24px 30px; }
