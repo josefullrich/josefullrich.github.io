@@ -477,3 +477,37 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
   .interest-card, .publication-card, .education-card, .experience-entry { break-inside: avoid; box-shadow: none; background: white; }
   .biography h2, .home-section h2 { font-size: 20pt; }
 }
+
+/* A single link covers the card, with the independent lab link above it. */
+.interest-detail { position: relative; }
+.interest-detail .interest-affiliation a { position: relative; z-index: 1; }
+.study-link { display: block; width: fit-content; margin-top: 14px; font-weight: 600; }
+.study-link::after { content: ""; position: absolute; inset: 0; }
+.interest-detail:has(.study-link:hover, .study-link:focus-visible) { border-color: var(--accent); }
+
+.study { max-width: 1000px; padding-top: 38px; }
+.study-back { display: inline-block; margin-bottom: 32px; font-size: 15px; }
+.study-split, .study-figures { display: grid; gap: 36px; align-items: center; grid-template-columns: 1.5fr 1fr; }
+.study h1 { font-size: clamp(31px, 3.6vw, 44px); text-wrap: balance; line-height: 1.1; }
+.study h2 { margin-bottom: 18px; text-wrap: balance; }
+.study-text p + p, .study-note p + p, .study-split p + p, .study-lab { margin-top: 15px; }
+.study-lab { color: var(--muted); font-size: 15px; }
+.study .research-question { font-size: 20px; line-height: 1.5; margin-block: 24px; }
+.study > section { margin-top: 44px; padding-top: 38px; border-top: 1px solid var(--line); }
+@media (min-width: 801px) {
+  .study-note { display: grid; grid-template-columns: 29% 1fr; gap: 5%; }
+  .study-note h2 { font-size: 26px; }
+}
+.study-figures { grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 26px; align-items: start; }
+.study figure a { display: block; border-radius: var(--radius); }
+.study figure img { width: 100%; border: 1px solid var(--line); border-radius: var(--radius); }
+.study-figures img { aspect-ratio: 1.44; object-fit: contain; background: white; }
+.study figcaption { margin-top: 9px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+@media (max-width: 800px) {
+  .study-split, .study-figures { grid-template-columns: 1fr; gap: 24px; }
+  .study-split figure { max-width: 420px; justify-self: center; }
+  .study { padding-top: 24px; }
+  .study-back { margin-bottom: 22px; }
+  .study h2 { font-size: 24px; }
+  .study > section { margin-top: 32px; padding-top: 28px; }
+}
