@@ -45,8 +45,7 @@
         <h1>Cellular Localization Using Digital Twins</h1>
         <p class="study-lab"><a href="https://wcsl.ece.ucsb.edu/">UCSB Wireless Communications and Sensornets Laboratory</a><br />Prof. Upamanyu Madhow</p>
         <p class="research-question"><em>How well do localization results obtained in simulation carry over to the physical environment?</em></p>
-        <p>In a Times Square digital twin, I conducted an experiment with four base stations and 5,000 simulated user positions. I obtained a mean two-dimensional localization error of 3.2 meters on a held-out validation set.</p>
-        <p>The experiment initially appeared promising, but I noticed that multiple recognizable skyscrapers were represented at exactly 17.5 meters.</p>
+        <p>We use digital twins of urban environments to train models that estimate a user’s position from cellular signals received at multiple base stations.</p>
       </div>
       <figure>
         <a href="../../assets/times-square.png" aria-label="View the Times Square digital twin at full size">
@@ -57,7 +56,7 @@
     </header>
 
     <section>
-      <h2>From City Geometry to a Position Estimate</h2>
+      <h2>System Model</h2>
       <div class="study-text">
         <p>In dense urban environments, buildings can block the line of sight to satellites. Those same buildings reflect a user’s cellular signal along multiple paths. The directions and delays of the arriving signals depend on both the user’s position and the surrounding geometry.</p>
         <p>We use NVIDIA Sionna RT to trace these paths through a three-dimensional model of the site. At each base station, we simulate reception of a known pilot sequence at an antenna array, add receiver noise, and correlate the signal in each beam with the pilot. The resulting beam-delay profile shows how much power arrives from each direction at each relative delay.</p>
@@ -83,7 +82,7 @@
       <h2>Why 17.5 Meters?</h2>
       <div>
         <p>I developed tools to generate realistic user trajectories and convert three-dimensional scenes into building-occupancy maps. The maps let us exclude user positions inside buildings, where the ray tracer could not produce valid propagation paths. A building with the right footprint but the wrong height could still change which paths reached a base station.</p>
-        <p>I traced the recurring heights to Geo2SigMap, the scene generation pipeline developed by Duke’s FuNCtions Laboratory. Buildings without OpenStreetMap height data received recurring filler values centered around 17.5 meters. In the tested 200 m × 200 m scene, 22% of buildings received these values.</p>
+        <p>In the Times Square digital twin, I noticed that several skyscrapers were exactly 17.5 meters tall. I traced this recurring height to Geo2SigMap, the scene generation pipeline developed by Duke’s FuNCtions Laboratory. Buildings without OpenStreetMap height data received recurring filler values centered around 17.5 meters. In the tested 200 m × 200 m scene, 22% of buildings received these values.</p>
         <p>I used geometric footprint matching to integrate building and building-part heights from Overture Maps into Geo2SigMap. This reduced the proportion of buildings assigned recognizable filler heights from 22% to 0% in the tested scene. I presented the investigation to Duke’s FuNCtions Laboratory and submitted a pull request. The lab later incorporated this approach into Geo2SigMap.</p>
       </div>
     </section>
