@@ -542,7 +542,10 @@ details[open] > summary .disclosure-arrow { transform: rotate(180deg); }
 .study-results thead th:first-child { border-top-left-radius: 11px; }
 .study-results thead th:last-child { border-top-right-radius: 11px; }
 .study-results tbody :is(th, td) { border-top: 1px solid var(--line); }
-.study-results td:last-child { color: var(--accent); font-weight: 600; }
+.study-nominal .study-results { margin-top: 24px; }
+.study-nominal td { white-space: nowrap; }
+.study-nominal tbody tr:last-child td,
+.study-split .study-results td:last-child { color: var(--accent); font-weight: 600; }
 @media (max-width: 600px) {
   .study-results { font-size: 14px; line-height: 1.4; }
   .study-results :is(th, td) { padding: 9px 6px; }
