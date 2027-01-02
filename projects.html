@@ -110,5 +110,13 @@
     openLinkedProject();
     window.addEventListener('hashchange', openLinkedProject);
   </script>
+  <script>
+    function openLinkedProject() {
+      const notes = document.querySelector('.selected-project:target .project-notes');
+      if (notes) notes.open = true;
+    }
+    openLinkedProject();
+    window.addEventListener('hashchange', openLinkedProject);
+  </script>
 </body>
 </html>
